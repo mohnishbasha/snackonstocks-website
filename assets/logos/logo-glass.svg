@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#dcfce7"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" fill="url(#bg)" rx="14"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="rgba(255,255,255,0.75)" stroke="rgba(22,163,74,0.2)" stroke-width="0.5"/>
+  <!-- Rising bars with a honey marker on the high -->
+  <rect x="16" y="33" width="8" height="15" rx="2" fill="#16a34a"/>
+  <rect x="28" y="26" width="8" height="22" rx="2" fill="rgba(22,163,74,0.4)"/>
+  <rect x="40" y="19" width="8" height="29" rx="2" fill="#16a34a"/>
+  <circle cx="44" cy="13" r="3.2" fill="#E9A23B"/>
+</svg>

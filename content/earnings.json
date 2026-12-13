@@ -1,0 +1,37 @@
+{
+  "week_of": "2026-12-14",
+  "updated": "2026-12-13",
+  "summary": "Oracle opens the week Monday after the close; Thursday is the heavy day with Accenture, General Mills, Nike and Micron; Darden and Carnival close it out Friday.",
+  "days": [
+    {"date": "2026-12-14", "reports": [
+      {"ticker": "ORCL", "name": "Oracle", "when": "After close", "call": "5:00 PM", "eps": "$1.56", "period": "FQ2 2027"},
+      {"ticker": "ABVX", "name": "Abivax", "when": "After close", "call": "", "eps": "", "period": "", "note": "Expected date, not company-confirmed"}
+    ]},
+    {"date": "2026-12-15", "reports": [
+      {"ticker": "HEI", "name": "HEICO", "when": "After close", "call": "Wed 9:00 AM", "eps": "$1.62", "period": "FQ4 2026"},
+      {"ticker": "NDSN", "name": "Nordson", "when": "After close", "call": "Wed 8:30 AM", "eps": "$3.46", "period": "FQ4 2026"},
+      {"ticker": "WOR", "name": "Worthington Enterprises", "when": "After close", "call": "", "eps": "", "period": "FQ2 2027"}
+    ]},
+    {"date": "2026-12-16", "reports": [
+      {"ticker": "JBL", "name": "Jabil", "when": "Before open", "call": "8:30 AM", "eps": "$3.54", "period": "FQ1 2027"},
+      {"ticker": "TTC", "name": "Toro", "when": "Before open", "call": "", "eps": "", "period": "FQ4 2026"},
+      {"ticker": "ABM", "name": "ABM Industries", "when": "Before open", "call": "", "eps": "", "period": "FQ4 2026"},
+      {"ticker": "LEN", "name": "Lennar", "when": "After close", "call": "Thu 11:00 AM", "eps": "$1.44", "period": "FQ4 2026", "note": "Some calendars list Tuesday"}
+    ]},
+    {"date": "2026-12-17", "reports": [
+      {"ticker": "ACN", "name": "Accenture", "when": "Before open", "call": "8:00 AM", "eps": "$3.90", "period": "FQ1 2027"},
+      {"ticker": "GIS", "name": "General Mills", "when": "Before open", "call": "9:00 AM", "eps": "$0.96", "period": "FQ2 2027"},
+      {"ticker": "FDS", "name": "FactSet", "when": "Before open", "call": "9:00 AM", "eps": "$5.03", "period": "FQ1 2027"},
+      {"ticker": "KMX", "name": "CarMax", "when": "Before open", "call": "", "eps": "", "period": "Quarter to Nov 30"},
+      {"ticker": "CTAS", "name": "Cintas", "when": "Time not announced", "call": "10:00 AM", "eps": "$1.36", "period": "FQ2 2027"},
+      {"ticker": "NKE", "name": "Nike", "when": "After close", "call": "5:00 PM", "eps": "$0.36", "period": "FQ2 2027"},
+      {"ticker": "MU", "name": "Micron", "when": "Time not announced", "call": "4:30 PM", "eps": "$37.95", "period": "FQ1 2027"},
+      {"ticker": "BB", "name": "BlackBerry", "when": "After close", "call": "", "eps": "", "period": "FQ3 2027"}
+    ]},
+    {"date": "2026-12-18", "reports": [
+      {"ticker": "DRI", "name": "Darden Restaurants", "when": "Before open", "call": "8:30 AM", "eps": "$2.28", "period": "FQ2 2027"},
+      {"ticker": "CCL", "name": "Carnival", "when": "Time not announced", "call": "10:00 AM", "eps": "$0.23", "period": "FQ4 2026", "note": "Results expected that morning"}
+    ]}
+  ],
+  "notes_html": "Companies worth $2 billion or more with dates on the US calendar, with times, call times and consensus EPS <a class=\"src\" href=\"https://www.stocktitan.net/articles/earnings-calendar-week-of-december-14-2026\">per StockTitan</a>, which says 18 of the 19 dates were set by the companies. Call times are Eastern. Calendars disagree in places: some list Lennar on Tuesday, and Oracle’s consensus EPS appears as $1.56, $1.89 and $1.93 depending on the source, <a class=\"src\" href=\"https://startupfortune.com/nike-oracle-and-micron-headline-a-crowded-earnings-week-starting-december-14/\">per Startup Fortune</a>. Dates and times can change, so confirm on the company’s investor relations page before you rely on them."
+}
