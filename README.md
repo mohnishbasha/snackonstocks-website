@@ -34,13 +34,14 @@ Publishing the same date again replaces that edition.
     {"label": "Stocks", "items": [{"name": "S&P 500", "value": "7,066.17", "change": "+0.28%", "dir": "up"}]},
     {"label": "Crypto", "items": []},
     {"label": "Gold & metals", "items": []},
-    {"label": "Forex", "items": []}
+    {"label": "Forex", "items": []},
+    {"label": "Economy", "items": [{"name": "CPI y/y", "value": "3.7%", "change": "est. 3.8%", "dir": "flat"}]}
   ],
   "ticker_note": "One line of HTML saying which session or time the ticker reflects, with <a class=\"src\" href=\"...\">source links</a>."
 }
 ```
 
-`dir` is `up`, `down` or `flat`. List each ticker item once; the build repeats rows for the scrolling strip.
+`dir` is `up`, `down` or `flat`. The Economy row carries the latest economic indicators (inflation, jobs, growth, rate odds): put the estimate or prior reading in `change` and use `flat`, since a higher reading is not simply good or bad. List each ticker item once; the build repeats rows for the scrolling strip.
 
 ### `content/YYYY-MM-DD.html`
 
