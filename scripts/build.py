@@ -49,6 +49,15 @@ FIRST_YEAR = 2026  # year of first publication
 _this_year = datetime.date.today().year
 COPYRIGHT_YEARS = str(FIRST_YEAR) if _this_year <= FIRST_YEAR else f"{FIRST_YEAR}–{_this_year}"
 
+GTM_ID = "GTM-NVWZ3HJR"  # Google Tag Manager container; set to "" to switch tagging off
+GTM_HEAD = ("<!-- Google Tag Manager -->\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':"
+            "new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],"
+            "j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src="
+            "'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);"
+            "})(window,document,'script','dataLayer','" + GTM_ID + "');</script>\n<!-- End Google Tag Manager -->\n") if GTM_ID else ""
+GTM_BODY = ('<!-- Google Tag Manager (noscript) -->\n<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=' + GTM_ID +
+            '" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>\n') if GTM_ID else ""
+
 esc = html.escape
 # Short content hash so browsers and the CDN never pair new pages with an old cached stylesheet.
 CSS_VERSION = hashlib.sha256((ROOT / "assets" / "site.css").read_bytes()).hexdigest()[:10]
@@ -168,7 +177,7 @@ def page(*, title, description, path, root, body, og_type="website"):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>{esc(title)}</title>
+{GTM_HEAD}<title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="{og_type}">
@@ -188,7 +197,7 @@ def page(*, title, description, path, root, body, og_type="website"):
 <link rel="stylesheet" href="{root}assets/site.css?v={CSS_VERSION}">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+{GTM_BODY}<a class="skip" href="#main">Skip to content</a>
 <header class="site-head"><div class="inner">
 <a class="logo" href="{home}" aria-label="{NAME} home"><img src="{root}assets/logos/logo-glass.svg" alt="" width="48" height="48"><span>snackonstocks<b>.com</b></span></a>
 <nav class="links" aria-label="Main navigation">{links}</nav>
