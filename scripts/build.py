@@ -44,6 +44,11 @@ LEGAL = [  # slug, title, one-line description; body in content/pages/<slug>.htm
 ]
 LEGAL_UPDATED = "December 13, 2026"
 
+OWNER = "Serverless Ventures LLC"  # the legal entity that owns the copyright, not the domain or brand
+FIRST_YEAR = 2026  # year of first publication
+_this_year = datetime.date.today().year
+COPYRIGHT_YEARS = str(FIRST_YEAR) if _this_year <= FIRST_YEAR else f"{FIRST_YEAR}–{_this_year}"
+
 esc = html.escape
 # Short content hash so browsers and the CDN never pair new pages with an old cached stylesheet.
 CSS_VERSION = hashlib.sha256((ROOT / "assets" / "site.css").read_bytes()).hexdigest()[:10]
@@ -198,7 +203,7 @@ def page(*, title, description, path, root, body, og_type="website"):
 <footer class="band"><div class="wrap foot">
 <p>{NAME} is published daily for information only. Nothing here is investment, tax or legal advice, or a recommendation to buy or sell any security or digital asset. Figures come from the linked third-party sources and may be delayed or wrong; check them before you act on them. See the full <a href="{root}disclaimer/">disclaimer</a>.</p>
 <p class="legal">{legal}</p>
-<p>&copy; {datetime.date.today().year} {NAME} · A <a href="https://serverlessvc.com">Serverless Ventures</a> publication · <a href="{root}feed.xml">RSS</a></p>
+<p>&copy; {COPYRIGHT_YEARS} {OWNER}. All rights reserved. {NAME} is a publication of <a href="https://serverlessvc.com">{OWNER}</a>. · <a href="{root}feed.xml">RSS</a></p>
 </div></footer>
 </body>
 </html>
