@@ -61,6 +61,7 @@ GTM_BODY = ('<!-- Google Tag Manager (noscript) -->\n<noscript><iframe src="http
 esc = html.escape
 # Short content hash so browsers and the CDN never pair new pages with an old cached stylesheet.
 CSS_VERSION = hashlib.sha256((ROOT / "assets" / "site.css").read_bytes()).hexdigest()[:10]
+JS_VERSION = hashlib.sha256((ROOT / "assets" / "mode.js").read_bytes() + (ROOT / "assets" / "scene3d.js").read_bytes()).hexdigest()[:10]
 LATEST = ""  # date of the newest edition, set in build()
 
 
@@ -201,6 +202,7 @@ def page(*, title, description, path, root, body, og_type="website"):
 <header class="site-head"><div class="inner">
 <a class="logo" href="{home}" aria-label="{NAME} home"><img src="{root}assets/logos/logo-glass.svg" alt="" width="48" height="48"><span>snackonstocks<b>.com</b></span></a>
 <nav class="links" aria-label="Main navigation">{links}</nav>
+<div class="mode" role="group" aria-label="Display mode"><button type="button" data-mode="2d" aria-pressed="true">2D</button><button type="button" data-mode="3d" aria-pressed="false">3D</button></div>
 <button class="menu-btn" id="menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu"><svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
 </div>
 <nav class="mobile" id="mobile-menu" aria-label="Mobile navigation">{links}</nav>
@@ -214,6 +216,7 @@ def page(*, title, description, path, root, body, og_type="website"):
 <p class="legal">{legal}</p>
 <p>&copy; {COPYRIGHT_YEARS} {OWNER}. All rights reserved. {NAME} is a publication of <a href="https://serverlessvc.com">{OWNER}</a>. · <a href="{root}feed.xml">RSS</a></p>
 </div></footer>
+<script src="{root}assets/mode.js?v={JS_VERSION}-{LATEST}" defer></script>
 </body>
 </html>
 """
@@ -234,6 +237,12 @@ def build():
     global LATEST
     LATEST = latest["date"]
     earnings = load_earnings()
+
+    # Data for the 3D market map: the latest edition's ticker
+    (ROOT / "assets" / "market.json").write_text(json.dumps({
+        "date": latest["date"], "label": short_date(latest["day"]),
+        "rows": latest.get("ticker") or [],
+    }, ensure_ascii=False) + "\n", encoding="utf-8")
 
     # Home
     inside = "".join(f"<li><b>{esc(t)}</b><span>{esc(d)}</span></li>" for t, d in INSIDE)
