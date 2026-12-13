@@ -9,6 +9,7 @@ Usage: python3 scripts/build.py
 """
 import datetime
 import email.utils
+import hashlib
 import html
 import json
 import pathlib
@@ -17,7 +18,8 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
-SITE = "https://www.snackonstocks.com"
+SITE = (ROOT / "CNAME").read_text(encoding="utf-8").strip() if (ROOT / "CNAME").exists() else "www.snackonstocks.com"
+SITE = "https://" + SITE  # canonical host follows the GitHub Pages custom domain
 NAME = "SnackOnStocks"
 TAGLINE = "The daily stock and crypto briefing"
 DESCRIPTION = ("A daily newsletter on stocks and crypto: the market close, top gainers and losers, "
@@ -43,6 +45,8 @@ LEGAL = [  # slug, title, one-line description; body in content/pages/<slug>.htm
 LEGAL_UPDATED = "December 13, 2026"
 
 esc = html.escape
+# Short content hash so browsers and the CDN never pair new pages with an old cached stylesheet.
+CSS_VERSION = hashlib.sha256((ROOT / "assets" / "site.css").read_bytes()).hexdigest()[:10]
 LATEST = ""  # date of the newest edition, set in build()
 
 
@@ -176,7 +180,7 @@ def page(*, title, description, path, root, body, og_type="website"):
 <meta name="theme-color" content="#F3F0E6" media="(prefers-color-scheme: light)">
 <meta property="og:image" content="{SITE}/assets/og-image.png">
 {FONT}
-<link rel="stylesheet" href="{root}assets/site.css">
+<link rel="stylesheet" href="{root}assets/site.css?v={CSS_VERSION}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

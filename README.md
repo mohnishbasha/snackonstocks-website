@@ -10,7 +10,7 @@ Static site for [www.snackonstocks.com](https://www.snackonstocks.com), hosted o
 | `content/YYYY-MM-DD.html` | Edition body: an HTML fragment of `<section class="sec">` blocks (source of truth) |
 | `content/earnings.json` | The current week's earnings calendar (source of truth for `/earnings/` and the home page strip) |
 | `content/pages/*.html` | Disclaimer, Terms of Service, Privacy Policy and Acceptable Use Policy text |
-| `scripts/build.py` | Generates everything below from `content/` (Python 3, standard library only) |
+| `scripts/build.py` | Generates everything below from `content/` (Python 3, standard library only). Takes the site address from `CNAME` and stamps the stylesheet link with a content hash, so always rebuild after changing `assets/site.css` |
 | `index.html`, `blog/`, `earnings/`, `signals/`, `disclaimer/`, `terms/`, `privacy/`, `acceptable-use/`, `feed.xml`, `sitemap.xml`, `robots.txt`, `404.html` | Generated. Do not edit by hand |
 | `assets/site.css` | Shared styles |
 | `assets/logos/logo-glass.svg`, `assets/favicon.svg`, `favicon.ico`, `assets/apple-touch-icon.png`, `assets/icon-*.png`, `assets/og-image.png` | Logo, favicons and the social card |
