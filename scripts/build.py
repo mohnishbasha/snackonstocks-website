@@ -172,7 +172,8 @@ def page(*, title, description, path, root, body, og_type="website"):
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="{root}favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="{root}assets/apple-touch-icon.png">
-<meta name="theme-color" content="#0C1D15">
+<meta name="theme-color" content="#0C1D15" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F3F0E6" media="(prefers-color-scheme: light)">
 <meta property="og:image" content="{SITE}/assets/og-image.png">
 {FONT}
 <link rel="stylesheet" href="{root}assets/site.css">
