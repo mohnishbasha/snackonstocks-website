@@ -1,0 +1,53 @@
+{
+  "title": "One more quiet day, then Oracle and the G20 open a central-bank week",
+  "summary": "The S&P 500 ended a 3.2% down week at 7,066 as oil fell 6% and bitcoin held near $47,700. Ahead: Oracle on Monday, PPI and retail sales, then the ECB, Bank of England and Bank of Japan.",
+  "ticker": [
+    {"label": "Stocks", "items": [
+      {"name": "S&P 500", "value": "7,066.17", "change": "+0.28%", "dir": "up"},
+      {"name": "Nasdaq", "value": "23,587.96", "change": "+1.09%", "dir": "up"},
+      {"name": "Dow", "value": "48,993.88", "change": "−0.31%", "dir": "down"},
+      {"name": "Russell 2000", "value": "2,646.16", "change": "−0.26%", "dir": "down"},
+      {"name": "VIX", "value": "23.25", "change": "−11.36%", "dir": "down"},
+      {"name": "US 10Y", "value": "4.88%", "change": "−5 bp", "dir": "down"}
+    ]},
+    {"label": "Crypto", "items": [
+      {"name": "BTC", "value": "$47,674", "change": "−0.07%", "dir": "down"},
+      {"name": "ETH", "value": "$1,469.88", "change": "+0.28%", "dir": "up"},
+      {"name": "SOL", "value": "$57.35", "change": "−1.25%", "dir": "down"},
+      {"name": "XRP", "value": "$0.7816", "change": "−0.12%", "dir": "down"},
+      {"name": "BNB", "value": "$449.81", "change": "−0.08%", "dir": "down"},
+      {"name": "TRX", "value": "$0.2750", "change": "+1.23%", "dir": "up"},
+      {"name": "HYPE", "value": "$60.92", "change": "+1.25%", "dir": "up"},
+      {"name": "ZEC", "value": "$718.60", "change": "−3.20%", "dir": "down"},
+      {"name": "LEO", "value": "$9.65", "change": "+3.86%", "dir": "up"},
+      {"name": "DOGE", "value": "$0.0479", "change": "+0.46%", "dir": "up"},
+      {"name": "XMR", "value": "$346.14", "change": "+3.77%", "dir": "up"},
+      {"name": "LINK", "value": "$7.19", "change": "−0.36%", "dir": "down"},
+      {"name": "ADA", "value": "$0.1233", "change": "−1.59%", "dir": "down"},
+      {"name": "XLM", "value": "$0.1246", "change": "+0.48%", "dir": "up"},
+      {"name": "BCH", "value": "$184.92", "change": "−0.41%", "dir": "down"},
+      {"name": "NEAR", "value": "$2.49", "change": "−2.14%", "dir": "down"}
+    ]},
+    {"label": "Gold & metals", "items": [
+      {"name": "Gold", "value": "$3,725.94", "change": "+1.15%", "dir": "up"},
+      {"name": "Silver", "value": "$43.78", "change": "+1.60%", "dir": "up"},
+      {"name": "Platinum", "value": "$1,287.70", "change": "−1.15%", "dir": "down"},
+      {"name": "Palladium", "value": "$909.50", "change": "−0.16%", "dir": "down"},
+      {"name": "Copper", "value": "$5.39/lb", "change": "−1.57%", "dir": "down"},
+      {"name": "Aluminum", "value": "$2,749/t", "change": "−0.48%", "dir": "down"},
+      {"name": "Nickel", "value": "$15,355/t", "change": "−0.10%", "dir": "down"},
+      {"name": "Zinc", "value": "$3,466/t", "change": "+0.27%", "dir": "up"}
+    ]},
+    {"label": "Forex", "items": [
+      {"name": "DXY", "value": "105.51", "change": "−0.16%", "dir": "down"},
+      {"name": "EUR/USD", "value": "1.0785", "change": "+0.20%", "dir": "up"},
+      {"name": "USD/JPY", "value": "161.38", "change": "−0.15%", "dir": "down"},
+      {"name": "GBP/USD", "value": "1.2921", "change": "+0.07%", "dir": "up"},
+      {"name": "USD/CNY", "value": "6.6854", "change": "+0.03%", "dir": "up"},
+      {"name": "USD/CAD", "value": "1.4383", "change": "−0.12%", "dir": "down"},
+      {"name": "AUD/USD", "value": "0.6524", "change": "+0.28%", "dir": "up"},
+      {"name": "USD/INR", "value": "92.31", "change": "−0.47%", "dir": "down"}
+    ]}
+  ],
+  "ticker_note": "Markets are closed for the weekend: stocks are Friday Dec 11’s 4 PM ET close, the last session, <a class=\"src\" href=\"https://portfolio-terminal.com/markets/stock-market-close/december-11-2026\">per Portfolio Terminal</a> and <a class=\"src\" href=\"https://ceoeconomy.com/article/nyse-market-close-2026-12-11\">CEO Economy</a>; crypto is <a class=\"src\" href=\"https://coinmarketcap.com/all/views/all/\">CoinMarketCap’s listing</a> Sunday morning Dec 13 (24h change); metals are Friday’s close <a class=\"src\" href=\"https://tradingeconomics.com/commodity/gold\">per Trading Economics</a> (<a class=\"src\" href=\"https://tradingeconomics.com/commodity/palladium\">palladium and base metals</a>); forex is Friday’s close <a class=\"src\" href=\"https://tradingeconomics.com/united-states/currency\">per Trading Economics</a>, updated Dec 13."
+}
